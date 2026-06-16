@@ -1,0 +1,667 @@
+{
+  "_NOTE": "Sample RealtyAPI response from /search/byurl endpoint. Full first 3 results shown, rest truncated.",
+  "_ENDPOINT": "GET https://zillow.realtyapi.io/search/byurl?url=https://www.zillow.com/homes/95338_rb/",
+  "_AUTH_HEADER": "x-realtyapi-key: {API_KEY}",
+  "_COVERAGE_SUMMARY": {
+    "95338_Mariposa": {
+      "total_results": 150,
+      "pages": 4
+    },
+    "95345_Midpines": {
+      "total_results": 8,
+      "pages": 1
+    },
+    "95318_ElPortal": {
+      "total_results": 0,
+      "pages": 0
+    }
+  },
+  "_PAGINATION": "Append 2_p/, 3_p/ etc to Zillow URL for subsequent pages. ~41 results per page.",
+  "message": "200: Success",
+  "total_results": 150,
+  "resultsPerPage": 41,
+  "totalPages": 4,
+  "currentPage": 1,
+  "listResultsTitle": "95338 Real Estate & Homes For Sale",
+  "paginated_url": "https://www.zillow.com/homes/95338_rb/?",
+  "Results": [
+    {
+      "zpid": "70398140",
+      "palsId": "313006_646894",
+      "rawHomeStatusCd": "ForSale",
+      "marketingStatusSimplifiedCd": "For Sale by Agent",
+      "imgSrc": "https://photos.zillowstatic.com/fp/69caacf5481185d25fb328e4c10a65ac-p_e.jpg",
+      "hasImage": true,
+      "detailUrl": "https://www.zillow.com/homedetails/7174-Hites-Cove-Rd-Mariposa-CA-95338/70398140_zpid/",
+      "statusType": "FOR_SALE",
+      "statusText": "House for sale",
+      "countryCurrency": "$",
+      "price": "$539,000",
+      "unformattedPrice": 539000,
+      "address": "7174 Hites Cove Rd, Mariposa, CA 95338",
+      "addressStreet": "7174 Hites Cove Rd",
+      "addressCity": "Mariposa",
+      "addressState": "CA",
+      "addressZipcode": "95338",
+      "isUndisclosedAddress": false,
+      "shouldShowRequestOnPrice": false,
+      "beds": 3,
+      "baths": 2,
+      "area": 2259,
+      "latLong": {
+        "latitude": 37.591496,
+        "longitude": -119.8521
+      },
+      "isZillowOwned": false,
+      "flexFieldText": "3D Tour",
+      "contentType": "threeDHome",
+      "hdpData": {
+        "homeInfo": {
+          "zpid": 70398140,
+          "streetAddress": "7174 Hites Cove Rd",
+          "zipcode": "95338",
+          "city": "Mariposa",
+          "state": "CA",
+          "latitude": 37.591496,
+          "longitude": -119.8521,
+          "price": 539000,
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "livingArea": 2259,
+          "homeType": "SINGLE_FAMILY",
+          "homeStatus": "FOR_SALE",
+          "daysOnZillow": 17,
+          "isFeatured": false,
+          "shouldHighlight": false,
+          "zestimate": 525700,
+          "rentZestimate": 3001,
+          "listing_sub_type": {
+            "is_FSBA": true
+          },
+          "isUnmappable": false,
+          "isPreforeclosureAuction": false,
+          "homeStatusForHDP": "FOR_SALE",
+          "priceForHDP": 539000,
+          "timeOnZillow": 1552186000,
+          "isNonOwnerOccupied": true,
+          "isPremierBuilder": false,
+          "isZillowOwned": false,
+          "currency": "USD",
+          "country": "USA",
+          "taxAssessedValue": 301011,
+          "lotAreaValue": 5.066,
+          "lotAreaUnit": "acres",
+          "isShowcaseListing": false
+        }
+      },
+      "isSaved": false,
+      "isUserClaimingOwner": false,
+      "isUserConfirmedClaim": false,
+      "pgapt": "ForSale",
+      "sgapt": "For Sale (Broker)",
+      "zestimate": 525700,
+      "shouldShowZestimateAsPrice": false,
+      "has3DModel": true,
+      "hasVideo": false,
+      "list": true,
+      "relaxed": false,
+      "carouselPhotosComposable": {
+        "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+        "communityBaseUrl": null,
+        "photoData": [
+          {
+            "photoKey": "69caacf5481185d25fb328e4c10a65ac"
+          },
+          {
+            "photoKey": "c0b1a724ccaae6244599bcf840820e26"
+          },
+          {
+            "photoKey": "babef762a8abf887312a01f85bf8ea37"
+          },
+          {
+            "photoKey": "307f1aadde27ee2de2fd199dcdbefe17"
+          },
+          {
+            "photoKey": "e50480696c16db54429b402dc48b413f"
+          },
+          {
+            "photoKey": "cef01f729b8886e2437e88a778311b44"
+          },
+          {
+            "photoKey": "ac3224ad807b82628eb8d77af5436458"
+          },
+          {
+            "photoKey": "d31ac92e0b211db89845595279850f13"
+          },
+          {
+            "photoKey": "b662463629dd5fd6f9a2115bcb37e4f8"
+          },
+          {
+            "photoKey": "5729f7df786883cc8c1ca2fb21dd2e8f"
+          },
+          {
+            "photoKey": "d8c18fdea32c1795c7647a4863b550d8"
+          },
+          {
+            "photoKey": "ed778c1d3b373beae2be9bdc6cc14964"
+          },
+          {
+            "photoKey": "1bbeeeb15904722087cdd490da1cf049"
+          },
+          {
+            "photoKey": "be9a6d2e0fe1f56c0877259e1bfdef8c"
+          },
+          {
+            "photoKey": "e20301cea897bcbe225d3fb2ed88bf46"
+          },
+          {
+            "photoKey": "ee1cbd24d08dc3c99e890b2868188894"
+          },
+          {
+            "photoKey": "c43af463361fa19a963769b3939527ae"
+          },
+          {
+            "photoKey": "806ce85cec16dbb6786aab657034c35a"
+          },
+          {
+            "photoKey": "22eaeb64574b2534c85d770f34e5b243"
+          },
+          {
+            "photoKey": "8485907d7fbbb24e9a7f376618ee07d3"
+          },
+          {
+            "photoKey": "f8bea6eec2e2c0ab16427e57201b1356"
+          },
+          {
+            "photoKey": "228ffe6493ca20db67ef8428ced930a9"
+          },
+          {
+            "photoKey": "d3048cfb77c5f4257737908015dcc79c"
+          },
+          {
+            "photoKey": "4bff34f1ec1407c524c563df17e2c211"
+          },
+          {
+            "photoKey": "b9747c4776e521a6de574a115aa6a352"
+          },
+          {
+            "photoKey": "4aaadf10c2686179193e17424e9b62c1"
+          },
+          {
+            "photoKey": "a4a26954d4d88f1ebbcebfee47c8acc2"
+          },
+          {
+            "photoKey": "05102736c8f403efcaf8a7a41e2ffe51"
+          },
+          {
+            "photoKey": "98e18688f02996e62023fb195e9393f4"
+          },
+          {
+            "photoKey": "9d5602382c163810746fe8e8ed965910"
+          },
+          {
+            "photoKey": "15582e0c1e584acb6ebaf036e692c757"
+          },
+          {
+            "photoKey": "791f09668a385c137bd5172557e0c198"
+          },
+          {
+            "photoKey": "31ec1abef2c36bfcdebe571826480173"
+          },
+          {
+            "photoKey": "c21f42045daf8dd80058e194386a273c"
+          },
+          {
+            "photoKey": "09d76c1b1566f4e022b0da6de2e3f002"
+          },
+          {
+            "photoKey": "bbcbb2e8e648b84f097efff73787d617"
+          },
+          {
+            "photoKey": "8a91aa3ce91ca90553006c82539e3619"
+          },
+          {
+            "photoKey": "ce342b84da165230581669fb5b9066ae"
+          },
+          {
+            "photoKey": "8d1edd4e814521aa2a8218144c74e3c8"
+          },
+          {
+            "photoKey": "405c6d9a0c6825ae66598930a6932094"
+          },
+          {
+            "photoKey": "9f328f07934548f36b138440c580df3c"
+          },
+          {
+            "photoKey": "61ab169ee9a6a839f15788667b28b801"
+          },
+          {
+            "photoKey": "09f3bc09f5032ed4b4261107a58826af"
+          },
+          {
+            "photoKey": "da797d2ea8490016fcd08e2c8c6cc661"
+          },
+          {
+            "photoKey": "1ff352e161a43087c7439bbe663f0d7d"
+          },
+          {
+            "photoKey": "6199b691f7ad43dffd1c118aa0da1ee4"
+          },
+          {
+            "photoKey": "657f5d091660d3e9a147c9aa08965d65"
+          },
+          {
+            "photoKey": "9976235d1d98382ff2401e613c95ba16"
+          },
+          {
+            "photoKey": "a998efb4f64bf3a5a3c3af0419c2dfeb"
+          },
+          {
+            "photoKey": "1b43fe78b2e9570531ac1500cdc376b1"
+          },
+          {
+            "photoKey": "d8ce4ebd8c157fc753b4931cac4cdece"
+          },
+          {
+            "photoKey": "90c9a6928d4628db166a1362dd5cb55f"
+          },
+          {
+            "photoKey": "13e788329b68116a47ba96ed92e1627b"
+          },
+          {
+            "photoKey": "e2125925bc8e0e919668e6f68142d01c"
+          },
+          {
+            "photoKey": "a8d98289ce6c85b7504ea81ff3be8ae6"
+          },
+          {
+            "photoKey": "0f2990f213e86112e24f7565c176c8c1"
+          },
+          {
+            "photoKey": "c0648e58f68f87cf38616f8183af5a13"
+          },
+          {
+            "photoKey": "ed03fd7499543876d004f9da37773ae4"
+          },
+          {
+            "photoKey": "e732596810203343a16bbe88deb38ef4"
+          },
+          {
+            "photoKey": "3f3bc66b3ea357976b0c20c9664e0bc3"
+          },
+          {
+            "photoKey": "4bb8dfd2067fd6cf2233ece36f73fb96"
+          },
+          {
+            "photoKey": "4a214754fe2caf7e96246dc8553d9513"
+          }
+        ],
+        "communityPhotoData": null,
+        "isStaticUrls": false
+      },
+      "isPaidBuilderNewConstruction": false
+    },
+    {
+      "zpid": "70398103",
+      "palsId": "313006_636164",
+      "rawHomeStatusCd": "ForSale",
+      "marketingStatusSimplifiedCd": "For Sale by Agent",
+      "imgSrc": "https://photos.zillowstatic.com/fp/d52b3b23c8c75b4b48c9ff50d601e9d0-p_e.jpg",
+      "hasImage": true,
+      "detailUrl": "https://www.zillow.com/homedetails/7115-Hites-Cove-Rd-Mariposa-CA-95338/70398103_zpid/",
+      "statusType": "FOR_SALE",
+      "statusText": "House for sale",
+      "countryCurrency": "$",
+      "price": "$320,000",
+      "unformattedPrice": 320000,
+      "address": "7115 Hites Cove Rd, Mariposa, CA 95338",
+      "addressStreet": "7115 Hites Cove Rd",
+      "addressCity": "Mariposa",
+      "addressState": "CA",
+      "addressZipcode": "95338",
+      "isUndisclosedAddress": false,
+      "shouldShowRequestOnPrice": false,
+      "beds": 3,
+      "baths": 2,
+      "area": 1236,
+      "latLong": {
+        "latitude": 37.58663,
+        "longitude": -119.85206
+      },
+      "isZillowOwned": false,
+      "flexFieldText": "3D Tour",
+      "contentType": "threeDHome",
+      "hdpData": {
+        "homeInfo": {
+          "zpid": 70398103,
+          "streetAddress": "7115 Hites Cove Rd",
+          "zipcode": "95338",
+          "city": "Mariposa",
+          "state": "CA",
+          "latitude": 37.58663,
+          "longitude": -119.85206,
+          "price": 320000,
+          "datePriceChanged": 1776927600000,
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "livingArea": 1236,
+          "homeType": "SINGLE_FAMILY",
+          "homeStatus": "FOR_SALE",
+          "daysOnZillow": 242,
+          "isFeatured": false,
+          "shouldHighlight": false,
+          "zestimate": 311400,
+          "rentZestimate": 2270,
+          "listing_sub_type": {
+            "is_FSBA": true
+          },
+          "priceReduction": "$22,000 (Apr 23)",
+          "isUnmappable": false,
+          "isPreforeclosureAuction": false,
+          "homeStatusForHDP": "FOR_SALE",
+          "priceForHDP": 320000,
+          "priceChange": -22000,
+          "timeOnZillow": 20992186000,
+          "isNonOwnerOccupied": true,
+          "isPremierBuilder": false,
+          "isZillowOwned": false,
+          "currency": "USD",
+          "country": "USA",
+          "taxAssessedValue": 278764,
+          "lotAreaValue": 0.45,
+          "lotAreaUnit": "acres",
+          "isShowcaseListing": false
+        }
+      },
+      "isSaved": false,
+      "isUserClaimingOwner": false,
+      "isUserConfirmedClaim": false,
+      "pgapt": "ForSale",
+      "sgapt": "For Sale (Broker)",
+      "zestimate": 311400,
+      "shouldShowZestimateAsPrice": false,
+      "has3DModel": true,
+      "hasVideo": false,
+      "list": true,
+      "relaxed": false,
+      "carouselPhotosComposable": {
+        "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+        "communityBaseUrl": null,
+        "photoData": [
+          {
+            "photoKey": "d52b3b23c8c75b4b48c9ff50d601e9d0"
+          },
+          {
+            "photoKey": "9f7ebb577f22168fcf2f7f12bff54bc3"
+          },
+          {
+            "photoKey": "97fdce708a4ee8d43c51182bb055768b"
+          },
+          {
+            "photoKey": "7be6ad5a0c213483c0b4f6dc90e038fd"
+          },
+          {
+            "photoKey": "fd79ee2396d4e050903846e72ac8f842"
+          },
+          {
+            "photoKey": "ba2cf5a821d568eed0963cdb5cfaf922"
+          },
+          {
+            "photoKey": "b64d0b07ce8b5f903e308037f6aeca3b"
+          },
+          {
+            "photoKey": "01ac0ff35cf1f973cc865ec46fb6f7a1"
+          },
+          {
+            "photoKey": "ca1db5013ce859556b5e6d229ede2e65"
+          },
+          {
+            "photoKey": "c067f14904af54b8d3e3e6bf4ce66707"
+          },
+          {
+            "photoKey": "7d905af78850150bc2b9ffea073313c7"
+          },
+          {
+            "photoKey": "5205230984b3f88cb0e1daf76e9ba8c2"
+          },
+          {
+            "photoKey": "81d14bdab4ed8d2ebfc592aafdd210f8"
+          },
+          {
+            "photoKey": "bed407468c170a88d49b88bb96ce83eb"
+          },
+          {
+            "photoKey": "b4a472d157701531e603f8696648d9ba"
+          },
+          {
+            "photoKey": "c91528f2fd32fe80f2ed17f27fb99c19"
+          },
+          {
+            "photoKey": "82405e8bbb425e9ec35f6a94d1db0fa4"
+          },
+          {
+            "photoKey": "89c744f5a943fb5aa084619358e18982"
+          },
+          {
+            "photoKey": "55e25909df528239003908d61eb17129"
+          },
+          {
+            "photoKey": "d276bd0a9d722ef39418d7be6b08d2bc"
+          },
+          {
+            "photoKey": "89724ea9922df7d88082ccafc23139c2"
+          },
+          {
+            "photoKey": "dcde6c2016267e3d967a0a43c3307d3e"
+          },
+          {
+            "photoKey": "c71c86415ab72f12ec89fcbb8e09a7e6"
+          },
+          {
+            "photoKey": "08a4dc78141d00bbf52521c6b701eb34"
+          },
+          {
+            "photoKey": "2252407621de1f323de5829955bb09c4"
+          },
+          {
+            "photoKey": "211bdc2e3644041f4620901b9f188c82"
+          },
+          {
+            "photoKey": "c1089e943605f0fbd6675dd1148e70f2"
+          },
+          {
+            "photoKey": "f0f4b92987ed89503d329f5326f140bf"
+          },
+          {
+            "photoKey": "65d0175f74b4b9054b330606668af574"
+          },
+          {
+            "photoKey": "f89266782559a0ee7156b64ce704ecdd"
+          },
+          {
+            "photoKey": "daf428907523aac9bf7a83940a9418f5"
+          },
+          {
+            "photoKey": "9707387cd60f272e3fa3b5cba1a2190b"
+          },
+          {
+            "photoKey": "bc085eff6bd42368d2bb3435d162df50"
+          },
+          {
+            "photoKey": "7f5d21c8d0149b6f504dd040f05c49ad"
+          },
+          {
+            "photoKey": "5c23de37b06ea9202313b6415d592871"
+          },
+          {
+            "photoKey": "5ab1bebc6cc6b569ee8e8fef119edf8b"
+          },
+          {
+            "photoKey": "b7b6ac0d6787fe3668c525b1126b9b17"
+          },
+          {
+            "photoKey": "18a85809a17c10e7cc63ee8744d2f90e"
+          },
+          {
+            "photoKey": "ae174df7f6127ef2a7da19a3c486a707"
+          },
+          {
+            "photoKey": "112615da47511820e1336106e3ec5afd"
+          },
+          {
+            "photoKey": "cd03449716bd26923d0c38fc6d49e6d6"
+          },
+          {
+            "photoKey": "4028287132b7a150fe5a92dac439a666"
+          },
+          {
+            "photoKey": "fa18590f01d0293d8744eea754cc632d"
+          },
+          {
+            "photoKey": "80e158036ed9a47da01a3753ab4d6b1f"
+          },
+          {
+            "photoKey": "c14eb9fc64566ba6d398f0d6a600a241"
+          },
+          {
+            "photoKey": "f1d95e22eb3e2e8dc2c94c780efecce6"
+          },
+          {
+            "photoKey": "3f42b1243a0c876769c1a66485cd2f96"
+          },
+          {
+            "photoKey": "5fcafc45fd5a18a52be3cf3280a5f989"
+          },
+          {
+            "photoKey": "28fc06235168a83e7212e18124cbbc55"
+          }
+        ],
+        "communityPhotoData": null,
+        "isStaticUrls": false
+      },
+      "isPaidBuilderNewConstruction": false
+    },
+    {
+      "zpid": "112376848",
+      "palsId": "3009_MP26082284",
+      "rawHomeStatusCd": "ForSale",
+      "marketingStatusSimplifiedCd": "For Sale by Agent",
+      "imgSrc": "https://photos.zillowstatic.com/fp/fcd42f4587f394c1c7b063aa2202997a-p_e.jpg",
+      "hasImage": true,
+      "detailUrl": "https://www.zillow.com/homedetails/4438-Grist-Rd-Mariposa-CA-95338/112376848_zpid/",
+      "statusType": "FOR_SALE",
+      "statusText": "Home for sale",
+      "countryCurrency": "$",
+      "price": "$300,000",
+      "unformattedPrice": 300000,
+      "address": "4438 Grist Rd, Mariposa, CA 95338",
+      "addressStreet": "4438 Grist Rd",
+      "addressCity": "Mariposa",
+      "addressState": "CA",
+      "addressZipcode": "95338",
+      "isUndisclosedAddress": false,
+      "shouldShowRequestOnPrice": false,
+      "beds": 3,
+      "baths": 2,
+      "area": 1620,
+      "latLong": {
+        "latitude": 37.443935,
+        "longitude": -119.923225
+      },
+      "isZillowOwned": false,
+      "flexFieldText": "Several storage sheds",
+      "contentType": "homeInsight",
+      "hdpData": {
+        "homeInfo": {
+          "zpid": 112376848,
+          "streetAddress": "4438 Grist Rd",
+          "zipcode": "95338",
+          "city": "Mariposa",
+          "state": "CA",
+          "latitude": 37.443935,
+          "longitude": -119.923225,
+          "price": 300000,
+          "bathrooms": 2,
+          "bedrooms": 3,
+          "livingArea": 1620,
+          "homeType": "MANUFACTURED",
+          "homeStatus": "FOR_SALE",
+          "daysOnZillow": 9,
+          "isFeatured": false,
+          "shouldHighlight": false,
+          "zestimate": 296500,
+          "rentZestimate": 2245,
+          "listing_sub_type": {
+            "is_FSBA": true
+          },
+          "isUnmappable": false,
+          "isPreforeclosureAuction": false,
+          "homeStatusForHDP": "FOR_SALE",
+          "priceForHDP": 300000,
+          "timeOnZillow": 860986000,
+          "isNonOwnerOccupied": true,
+          "isPremierBuilder": false,
+          "isZillowOwned": false,
+          "currency": "USD",
+          "country": "USA",
+          "taxAssessedValue": 157582,
+          "lotAreaValue": 6.62,
+          "lotAreaUnit": "acres",
+          "isShowcaseListing": false
+        }
+      },
+      "isSaved": false,
+      "isUserClaimingOwner": false,
+      "isUserConfirmedClaim": false,
+      "pgapt": "ForSale",
+      "sgapt": "For Sale (Broker)",
+      "zestimate": 296500,
+      "shouldShowZestimateAsPrice": false,
+      "has3DModel": false,
+      "hasVideo": false,
+      "list": true,
+      "relaxed": false,
+      "brokerName": "Century 21 Sierra Realtors",
+      "carouselPhotosComposable": {
+        "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+        "communityBaseUrl": null,
+        "photoData": [
+          {
+            "photoKey": "fcd42f4587f394c1c7b063aa2202997a"
+          },
+          {
+            "photoKey": "6cf327364d6849ce21c9a31a14a9f838"
+          },
+          {
+            "photoKey": "03c26e48a15042e1b011dcdf4b8ccdfb"
+          },
+          {
+            "photoKey": "efd0e8b357e545058bcbd8c99dd9ad1d"
+          },
+          {
+            "photoKey": "9a6c812bc25a8e634acf8578c7e513b3"
+          },
+          {
+            "photoKey": "04bbdab287275d61c17995c3585e51db"
+          },
+          {
+            "photoKey": "c715af0e891ccba591ee8ce8962f903a"
+          },
+          {
+            "photoKey": "c8b409062ec69c08d5ede4c4d48a4beb"
+          },
+          {
+            "photoKey": "8649267cdf1ec7c6d234ef9c158f3d15"
+          },
+          {
+            "photoKey": "53ce8032971fe20efb41ebfa0fa5b0b8"
+          }
+        ],
+        "communityPhotoData": null,
+        "isStaticUrls": false
+      },
+      "isPaidBuilderNewConstruction": false
+    }
+  ],
+  "Results_TRUNCATED": "41 results on this page, showing first 3"
+}

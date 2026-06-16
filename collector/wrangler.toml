@@ -1,0 +1,14 @@
+name = "yosemite-property-collector"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+[triggers]
+crons = ["0 */6 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "yosemite-properties"
+database_id = "your-d1-database-id"  # from `wrangler d1 create yosemite-properties`
+
+# REALTY_API_KEY is a secret — set via:
+# echo "YOUR_KEY" | npx wrangler secret put REALTY_API_KEY
